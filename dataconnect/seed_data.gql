@@ -1,0 +1,49 @@
+mutation SeedDatabase @auth(level: USER, insecureReason: "This mutation is for seeding data and is only used in development.") @transaction {
+  user_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440000",
+      displayName: "Alice Smith",
+      email: "alice.smith@example.com",
+      createdAt: "2024-01-01T00:00:00Z",
+      userType: "patient"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440001",
+      displayName: "Bob Johnson",
+      email: "bob.johnson@example.com",
+      createdAt: "2024-01-01T00:00:00Z",
+      userType: "medical_professional"
+    }
+  ])
+  medicalProfessional_insertMany(data: [
+    {
+      id: "650e8400-e29b-41d4-a716-446655440002",
+      userId: "550e8400-e29b-41d4-a716-446655440001",
+      clinicName: "General Hospital",
+      clinicAddress: "123 Main St",
+      specialty: "Cardiology"
+    }
+  ])
+  availability_insertMany(data: [
+    {
+      id: "750e8400-e29b-41d4-a716-446655440003",
+      professionalId: "650e8400-e29b-41d4-a716-446655440002",
+      availableDate: "2024-07-01",
+      startTime: "09:00",
+      endTime: "17:00",
+      isBooked: false
+    }
+  ])
+  appointment_insertMany(data: [
+    {
+      id: "850e8400-e29b-41d4-a716-446655440004",
+      patientId: "550e8400-e29b-41d4-a716-446655440000",
+      professionalId: "650e8400-e29b-41d4-a716-446655440002",
+      appointmentDate: "2024-07-01",
+      appointmentTime: "10:00",
+      createdAt: "2024-06-20T00:00:00Z",
+      notes: "Follow-up appointment",
+      status: "scheduled"
+    }
+  ])
+}

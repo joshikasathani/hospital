@@ -1,0 +1,27 @@
+mutation CreateUser($displayName: String!, $email: String!, $userType: String!) @auth(level: USER) {
+  user_insert(data: {displayName: $displayName, email: $email, userType: $userType, createdAt_expr: "request.time"})
+}
+
+query GetMedicalProfessionalsBySpecialty($specialty: String!) @auth(level: PUBLIC, insecureReason: "This operation is safe to expose to the public") {
+  medicalProfessionals(where: {specialty: {eq: $specialty}}) {
+    id
+    clinicName
+    clinicAddress
+    experienceYears
+    qualifications
+  }
+}
+
+mutation CreateAppointment($patientId: UUID!, $professionalId: UUID!, $appointmentDate: Date!, $appointmentTime: String!, $notes: String!, $status: String!) @auth(level: USER) {
+  appointment_insert(data: {patientId: $patientId, professionalId: $professionalId, appointmentDate: $appointmentDate, appointmentTime: $appointmentTime, notes: $notes, status: $status, createdAt_expr: "request.time"})
+}
+
+query GetAvailabilitiesByProfessionalAndDate($professionalId: UUID!, $availableDate: Date!) @auth(level: USER) {
+  availabilities(where: {professionalId: {eq: $professionalId}, availableDate: {eq: $availableDate}}) {
+    id
+    startTime
+    endTime
+    isBooked
+    roomNumber
+  }
+}

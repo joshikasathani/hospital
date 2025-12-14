@@ -1,0 +1,36 @@
+type User @table {
+  displayName: String!
+  email: String!
+  createdAt: Timestamp!
+  userType: String!
+  phoneNumber: String
+  address: String
+}
+
+type MedicalProfessional @table {
+  user: User!
+  specialty: String!
+  clinicName: String!
+  clinicAddress: String!
+  qualifications: String
+  experienceYears: Int
+}
+
+type Appointment @table {
+  patient: User!
+  professional: MedicalProfessional!
+  appointmentDate: Date!
+  appointmentTime: String!
+  status: String!
+  createdAt: Timestamp!
+  notes: String
+}
+
+type Availability @table {
+  professional: MedicalProfessional!
+  availableDate: Date!
+  startTime: String!
+  endTime: String!
+  isBooked: Boolean!
+  roomNumber: String
+}
