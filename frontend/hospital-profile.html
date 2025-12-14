@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Profile - MediBook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hospital"></i>
+                <span>MediBook</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="hospitals.html" class="nav-link">Hospitals</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="#" id="loginBtn" class="nav-link">Login</a></li>
+                <li><a href="#" id="registerBtn" class="nav-link">Register</a></li>
+                <li><a href="#" id="profileBtn" class="nav-link" style="display: none;">Profile</a></li>
+                <li><a href="#" id="logoutBtn" class="nav-link" style="display: none;">Logout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 id="hospitalName">Hospital Name</h1>
+            <p id="hospitalCategory">Category</p>
+        </div>
+    </section>
+
+    <!-- Hospital Details -->
+    <section class="hospital-details">
+        <div class="container">
+            <div class="hospital-content">
+                <div class="hospital-info">
+                    <div class="hospital-image">
+                        <img id="hospitalImage" src="https://via.placeholder.com/400x300" alt="Hospital">
+                    </div>
+                    <div class="hospital-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span id="hospitalRating">4.5</span>
+                            <span>(<span id="totalReviews">100</span> reviews)</span>
+                        </div>
+                        <div class="emergency-badge" id="emergencyBadge" style="display: none;">
+                            <i class="fas fa-ambulance"></i>
+                            Emergency Services Available
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hospital-description">
+                    <h2>About Hospital</h2>
+                    <p id="hospitalDescription">Hospital description will be loaded here.</p>
+                    
+                    <div class="hospital-details-grid">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p id="hospitalAddress">Loading...</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p id="hospitalPhone">Loading...</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p id="hospitalEmail">Loading...</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Timings</h4>
+                                <p id="hospitalTimings">Loading...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Section -->
+            <div class="services-section">
+                <h2>Available Services</h2>
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Services will be loaded dynamically -->
+                </div>
+            </div>
+
+            <!-- Facilities Section -->
+            <div class="facilities-section">
+                <h2>Facilities</h2>
+                <div class="facilities-grid" id="facilitiesGrid">
+                    <!-- Facilities will be loaded dynamically -->
+                </div>
+            </div>
+
+            <!-- Booking Section -->
+            <div class="booking-section">
+                <h2>Book an Appointment</h2>
+                <div class="booking-form">
+                    <form id="appointmentForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="serviceSelect">Select Service</label>
+                                <select id="serviceSelect" required>
+                                    <option value="">Choose a service...</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentDate">Appointment Date</label>
+                                <input type="date" id="appointmentDate" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentTime">Appointment Time</label>
+                                <select id="appointmentTime" required>
+                                    <option value="">Select time...</option>
+                                    <option value="09:00">09:00 AM</option>
+                                    <option value="09:30">09:30 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="10:30">10:30 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="11:30">11:30 AM</option>
+                                    <option value="14:00">02:00 PM</option>
+                                    <option value="14:30">02:30 PM</option>
+                                    <option value="15:00">03:00 PM</option>
+                                    <option value="15:30">03:30 PM</option>
+                                    <option value="16:00">04:00 PM</option>
+                                    <option value="16:30">04:30 PM</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="patientName">Patient Name</label>
+                                <input type="text" id="patientName" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patientPhone">Patient Phone</label>
+                                <input type="tel" id="patientPhone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="patientEmail">Patient Email</label>
+                                <input type="email" id="patientEmail">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="patientAge">Age</label>
+                                <input type="number" id="patientAge" min="1" max="120">
+                            </div>
+                            <div class="form-group">
+                                <label for="patientGender">Gender</label>
+                                <select id="patientGender">
+                                    <option value="">Select...</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="symptoms">Symptoms (Optional)</label>
+                            <textarea id="symptoms" rows="3" placeholder="Describe your symptoms..."></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Book Appointment</button>
+                            <div class="service-price">
+                                Total Price: ₹<span id="totalPrice">0</span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MediBook</h3>
+                    <p>Your trusted healthcare booking platform</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="hospitals.html">Find Hospitals</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Hospital Booking</a></li>
+                        <li><a href="#">Doctor Consultation</a></li>
+                        <li><a href="#">Emergency Services</a></li>
+                        <li><a href="#">Health Checkup</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> support@medibook.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Healthcare Lane, City - 123456</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MediBook. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/payment.js"></script>
+</body>
+</html>

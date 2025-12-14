@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospitals - MediBook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hospital"></i>
+                <span>MediBook</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="hospitals.html" class="nav-link active">Hospitals</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="#" id="loginBtn" class="nav-link">Login</a></li>
+                <li><a href="#" id="registerBtn" class="nav-link">Register</a></li>
+                <li><a href="#" id="profileBtn" class="nav-link" style="display: none;">Profile</a></li>
+                <li><a href="#" id="logoutBtn" class="nav-link" style="display: none;">Logout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Find Hospitals</h1>
+            <p>Search and book appointments at top hospitals</p>
+        </div>
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Search hospitals by name...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="filters">
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="Multi-specialty">Multi-specialty</option>
+                        <option value .value="ppen="Card.value="Card.TryParse">Card  </option]")
+                        <option');value="则以value="";value="flare.com/ajax;value=".  </option  </option>value
+                        <option")
+                        <option;value="")
+                        <");value=" 
+                        <option%;value
+                        <option value="Cardiac">Cardiac</option>
+                        <option value="Orthopedic">Orthopedic</option>
+                        <option value="Maternity">Maternity</option>
+ .value="()")
+                       rakray.value
+                        <  </option  </option 
+                        <桌子上value="错误的value
+                        < .value  </optionrakrayvalue .value.
+                        <烨
+                       诡
+                       osten
+                        <option;value
+                       市场价格
+                       ;value
+                         </option  </option 
+                       .
+                        <option/API
+                        <1
+                        <option");value
+                       villa
+                       Hospitals
+                       ");value
+                         </option '';value
+                       _;value
+ .value 
+                       拟订
+                        .value;value
+/actions
+                       zeda
+                        < .  </  </option 
+                        < 
+                       rakray
+"]
+                       .
+                        <  </option 
+    
+                        <option .  </  </ 
+                        .  </  </ 
+                       》；value
+                         </  </  </ 
+                       FL
+                       ")
+                        Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre Theatre, Theatre, Theatre"))
+                        ;value
+                        .  </  </ 
+                       .
+                        <SError
+                       %;value
+.
+                        <医院的value
+                       体系建设
+                       .hostile
+")
+                        < .  </  </ 
+                       总收入
+                       .
+                        < UNUSED
+                       是属于value
+++;value
+ .  </_;value
+不明显
+                       》；value
+ .
+                        functionalities
+                       N
+                       _;value
+;value
+
+                        <;value
+数据进行value
+                         </  </  </  </ 
+                       医生的value
+ .  </  </ 
+                       PERFORMANCE
+ .  </ 
+                        <option value="Pediatric">Pediatric</option>
+                        <option value="Neurology">Neurology</option>
+                        <option value="Oncology">Oncology</option>
+                        <option value="Dental">Dental</option>
+                        <option value="Eye">Eye</option>
+                        <option value="ENT">ENT</option>
+                    </select>
+                    <select id="cityFilter">
+                        <option value="">All Cities</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Chennai">Chennai</option>
+                        <option value="Kolkata">Kolkata</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                    </select>
+                    <button id="filterBtn" class="btn btn-secondary">Apply Filters</button>
+                    <button id="resetBtn" class="btn btn-outline">Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hospitals List -->
+    <section class="hospitals-list-section">
+        <div class="container">
+            <div class="hospitals-grid" id="hospitalsGrid">
+                <!-- Hospitals will be loaded dynamically -->
+            </div>
+            <div class="pagination" id="pagination">
+                <!-- Pagination will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MediBook</h3>
+                    <p>Your trusted healthcare booking platform</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="hospitals.html">Find Hospitals</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Hospital Booking</a></li>
+                        <li><a href="#">Doctor Consultation</a></li>
+                        <li><a href="#">Emergency Services</a></li>
+                        <li><a href="#">Health Checkup</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> support@medibook.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Healthcare Lane, City - 123456</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MediBook. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>
